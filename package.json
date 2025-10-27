@@ -1,0 +1,45 @@
+{
+  "name": "botgeorgie",
+  "version": "1.0.0",
+  "description": "Aplicación de automatización de envío de CV a LinkedIn",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VOLTEAinc/botgeorgie.git"
+  },
+  "keywords": [
+    "linkedin",
+    "automation",
+    "cv",
+    "job-application"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "@types/node": "^22.9.0",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "autoprefixer": "^10.4.20",
+    "better-sqlite3": "^11.5.0",
+    "mammoth": "^1.8.0",
+    "next": "^15.0.3",
+    "openai": "^4.73.0",
+    "pdf-parse": "^1.1.1",
+    "postcss": "^8.4.47",
+    "puppeteer": "^23.7.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/pdf-parse": "^1.1.5"
+  }
+}
